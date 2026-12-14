@@ -139,18 +139,31 @@ erDiagram
 
 ```
 .
-├── README.md
-├── Datasets/                          # table exports or CSVs (add yours here)
-├── sql/
+├── Datasets/
+│   ├── purchase_orders.csv
+│   ├── shipments.csv
+│   ├── staff.csv
+│   ├── suppliers.csv
+│   ├── vehicles.csv
+│   └── warehouses.csv
+│
+├── Diagrams/
+│   └── ER Diagram.pgerd
+│
+├── Documents/
+│   ├── Retail_Supply_Chain_Warehousing_Analytics.pptx
+│   └── Retail_Supply_Chain_documentation.docx
+│
+├── SQL Project/
+│   ├── PSQLProject.sql
 │   ├── 4.1_Understand_Purchase_Order_Demand_Main_Insights.sql
 │   ├── 4.2_Understand_Warehouse_Ordering_Behaviour.sql
 │   ├── 4.3_Evaluate_Shipment_Performance.sql
 │   ├── 4.4_Staff_and_Vehicle_Performance_Analysis.sql
 │   └── 4.5_Main_Shipment_Insights.sql
-├── docs/
-│   └── Retail_Supply_Chain_documentation.docx
-└── presentation/
-    └── Retail_Supply_Chain_Warehousing_Analytics.pptx
+│
+├── LICENSE
+└── README.md
 ```
 
 ## How to run
