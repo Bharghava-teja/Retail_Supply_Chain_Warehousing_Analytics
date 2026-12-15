@@ -187,7 +187,6 @@ erDiagram
 
 ## Team
 
-> Replace with your own details.
 
 | Name | Role | LinkedIn | GitHub |
 |------|------|----------|--------|
